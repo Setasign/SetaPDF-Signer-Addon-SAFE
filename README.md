@@ -111,7 +111,7 @@ You can pass several files as an array to the `sign($files)` method:
 ```php
 $files = [
     [
-        'in' => string|SetaPDF_Core_Reader_ReaderInterface,
+        'in' => string|\setasign\SetaPDF2\Core\Reader\ReaderInterface,
         'out' => 'path/to/result.pdf'    
     ]   
 ];
